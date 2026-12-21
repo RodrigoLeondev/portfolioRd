@@ -12,8 +12,7 @@ const PLACEHOLDERS = [
 
 export function App() {
   return (
-    <AppShell footer={<Footer />}>
-      <Nav />
+    <AppShell header={<Nav />} footer={<Footer />}>
       {PLACEHOLDERS.map(({ id, label, title }) => (
         <Section key={id} id={id} label={label} title={title}>
           <div className="h-72 rounded-xl border border-border bg-surface p-6">
