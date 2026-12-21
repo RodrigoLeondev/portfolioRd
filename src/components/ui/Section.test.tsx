@@ -29,4 +29,11 @@ describe('Section', () => {
     expect(screen.getByText('Career')).toBeInTheDocument();
     expect(screen.getByText('Section body')).toBeInTheDocument();
   });
+
+  it('omits the label when none is given', () => {
+    render(<Section id="projects" title="Projects" />);
+
+    const region = screen.getByRole('region', { name: 'Projects' });
+    expect(region).toHaveTextContent(/^Projects$/);
+  });
 });

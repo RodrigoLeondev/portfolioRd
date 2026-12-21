@@ -3,9 +3,9 @@ import { cn } from '@/lib/cn';
 import { Container } from '@/components/ui/Container';
 
 interface SectionProps {
-  id?: string;
+  id: string;
   label?: string;
-  title?: string;
+  title: string;
   children?: ReactNode;
   className?: string;
 }
@@ -18,7 +18,9 @@ export function Section({ id, label, title, children, className }: SectionProps)
       className={cn('scroll-mt-20 py-16 sm:py-24', className)}
     >
       <Container>
-        <p className="text-accent font-mono text-xs tracking-widest uppercase">{label}</p>
+        {label && (
+          <p className="text-accent font-mono text-xs tracking-widest uppercase">{label}</p>
+        )}
         <h2
           id={`${id}-title`}
           className="font-display mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl"

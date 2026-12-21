@@ -9,10 +9,10 @@ interface AppShellProps {
 
 export function AppShell({ header, children, footer }: AppShellProps) {
   return (
-    <div>
+    <div className="relative isolate min-h-dvh">
       <PageBackground />
       {header}
-      <main>{children}</main>
+      <main id="contenido">{children}</main>
       {footer}
     </div>
   );

@@ -13,6 +13,12 @@ describe('AppShell', () => {
     expect(screen.getByRole('main')).toHaveTextContent('Page content');
   });
 
+  it('gives the main landmark the skip-link target id', () => {
+    render(<AppShell />);
+
+    expect(screen.getByRole('main')).toHaveAttribute('id', 'contenido');
+  });
+
   it('renders the header and footer it receives', () => {
     render(<AppShell header={<header>Top</header>} footer={<footer>Bottom</footer>} />);
 
