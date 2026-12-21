@@ -19,11 +19,11 @@ export function Section({ id, label, title, children, className }: SectionProps)
     >
       <Container>
         {label && (
-          <p className="text-accent font-mono text-xs tracking-widest uppercase">{label}</p>
+          <p className="font-mono text-xs tracking-widest text-accent uppercase">{label}</p>
         )}
         <h2
           id={`${id}-title`}
-          className="font-display mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl"
+          className="mt-2 font-display text-3xl font-semibold tracking-tight text-balance sm:text-4xl"
         >
           {title}
         </h2>
