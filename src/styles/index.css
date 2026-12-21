@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+/* Permite usar la clase .dark en <html> en lugar del tema del sistema */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f7f9fc;
+  --surface: #ffffff;
+  --border: #dbe3ef;
+  --foreground: #0b1220;
+  --muted: #5b6b85;
+  --accent: #0e7490;
+  --accent-foreground: #ffffff;
+}
+
+.dark {
+  --background: #0a0f1c;
+  --surface: #111a2e;
+  --border: #1e2a44;
+  --foreground: #e6edf7;
+  --muted: #8b9bb4;
+  --accent: #22d3ee;
+  --accent-foreground: #0a0f1c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
