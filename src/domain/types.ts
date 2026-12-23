@@ -90,11 +90,11 @@ export interface Profile {
   name: string;
   shortName: string;
   initials: string;
-  title: string;
+  role: string;
   location: string;
   availability: string;
   email: string;
-  photo: { src: string | null; alt: string };
+  photo: { src: string; alt: string };
   links: { github: string; linkedin: string };
   seo: { title: string; description: string };
   nav: readonly NavLink[];

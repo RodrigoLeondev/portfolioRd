@@ -4,12 +4,12 @@ export const profile: Profile = {
   name: 'Rodrigo Alejandro León Alanis',
   shortName: 'Rodrigo León',
   initials: 'RL',
-  title: 'Full Stack Developer & Functional Lead',
+  role: 'Full Stack Developer & Functional Lead',
   location: 'CDMX, México',
   availability: 'Disponible de inmediato · CDMX / Remoto',
   email: 'rodrigoleon.dev@gmail.com',
   photo: {
-    src: null,
+    src: '/images/perfil.webp',
     alt: 'Retrato de Rodrigo León',
   },
   links: {

@@ -3,9 +3,9 @@ import { cn } from '@/lib/cn';
 import { Container } from '@/components/ui/Container';
 
 interface SectionProps {
-  id: string;
+  id?: string;
   label?: string;
-  title: string;
+  title?: string;
   children?: ReactNode;
   className?: string;
 }

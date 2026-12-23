@@ -1,6 +1,5 @@
 @import 'tailwindcss';
 
-/* Permite usar la clase .dark en <html> en lugar del tema del sistema */
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
@@ -10,6 +9,7 @@
   --foreground: #0b1220;
   --muted: #5b6b85;
   --accent: #0e7490;
+  --accent-2: #4f46e5;
   --accent-foreground: #ffffff;
 }
 
@@ -20,6 +20,7 @@
   --foreground: #e6edf7;
   --muted: #8b9bb4;
   --accent: #22d3ee;
+  --accent-2: #818cf8;
   --accent-foreground: #0a0f1c;
 }
 
@@ -30,6 +31,7 @@
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
   --color-accent-foreground: var(--accent-foreground);
 
   --font-sans: 'Inter Variable', system-ui, sans-serif;
