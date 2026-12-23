@@ -1,9 +1,10 @@
 import { useRef } from 'react';
 import { Container } from '../ui/Container';
 import { CvDropdown } from '../ui/CvDropdown';
-import { profile } from '@/data/profile';
+import { useProfile } from '@/hooks/useProfile';
 
 function Nav() {
+  const profile = useProfile();
   const headerRef = useRef<HTMLElement>(null);
   return (
     <header

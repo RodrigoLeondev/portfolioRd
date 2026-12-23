@@ -2,8 +2,8 @@ import { ChevronDown, Download } from 'lucide-react';
 import { useCallback, useId, useRef, useState } from 'react';
 
 import { buttonStyles, type ButtonSize, type ButtonVariant } from '@/components/ui/buttonStyles';
-import { profile } from '@/data/profile';
 import { useDismiss } from '@/hooks/useDismiss';
+import { useProfile } from '@/hooks/useProfile';
 import { cn } from '@/lib/cn';
 
 interface CvDropdownProps {
@@ -21,6 +21,7 @@ export function CvDropdown({
   placement = 'bottom',
   className,
 }: CvDropdownProps) {
+  const profile = useProfile();
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
