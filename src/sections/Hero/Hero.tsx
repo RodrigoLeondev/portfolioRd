@@ -17,7 +17,7 @@ export function Hero() {
 
   return (
     <section id="inicio" aria-labelledby="hero-title" className="py-16 sm:py-24">
-      <Container className="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-start">
+      <Container className="grid gap-12 lg:grid-cols-[1fr_1fr] lg:items-start">
         <div>
           <p className="inline-flex rounded-full border border-border bg-surface/60 px-3 py-1 text-xs text-muted">
             {profile.availability}
@@ -42,7 +42,7 @@ export function Hero() {
             </a>
           </div>
         </div>
-        <div>
+        <div className="flex flex-col gap-6 lg:sticky lg:top-45 lg:pl-6">
           <ProfileCard
             name={profile.name}
             role={profile.role}
