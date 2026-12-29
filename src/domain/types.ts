@@ -105,7 +105,7 @@ export interface Profile {
     terminal: { typeName: string; variable: string; entries: readonly TerminalEntry[] };
   };
   impact: readonly Stat[];
-  about: { title: string; body: Record<Track, string> };
+  about: { title: string; body: Record<Track, string[]> };
   stack: readonly StackGroup[];
   experience: {
     filters: readonly { value: TrackFilter; label: string }[];

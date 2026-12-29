@@ -106,8 +106,14 @@ export const profile: Profile = {
   about: {
     title: 'Sobre mí',
     body: {
-      dev: 'Antes de programar dirigí durante 6 años el servicio nacional de siniestros y reparaciones para aseguradoras y grandes cadenas retail. Hoy diseño microservicios y plataformas con Arquitectura Hexagonal y SOLID, y aporto visión funcional: requerimientos, prototipos, tiempos y coordinación de equipos. Scrum Master certificado.',
-      ops: 'Dirigí durante 6 años el servicio nacional de siniestros y reparaciones para aseguradoras y grandes cadenas retail, con un flujo de extremo a extremo y cobertura nacional: -70% reincidencias y -40% costos operativos. Hoy llevo esa visión a software como líder funcional: requerimientos, prototipos, tiempos y coordinación de equipos. Scrum Master certificado.',
+      dev: [
+        'Desarrollador full stack con más de 2 años entregando producto: dos apps en producción en LTP Global (un sistema administrativo aduanal y una app móvil en React Native) y hoy una plataforma de programación de TV para 3 canales en Muhami, con microservicios en Python, Kafka y gRPC, micro frontends en React y CI/CD en AWS.',
+        'Vengo de seis años dirigiendo operaciones, así que entiendo el negocio detrás del código y priorizo lo que resuelve un problema real. Busco un equipo de producto donde aportar como desarrollador full stack.',
+      ],
+      ops: [
+        'Seis años dirigiendo la operación de un Service Center para cuentas como AIG, ACA y retail: bajé 70% las reincidencias y 40% los costos operativos.',
+        'Desde 2024 llevo esa visión a tecnología: fui líder funcional en LTP Global, traduciendo necesidades del negocio en prototipos en Figma para dos apps en producción, y soy Scrum Master certificado. Hablo el idioma de operaciones y el de tecnología. Busco un rol de gerencia de operaciones o liderazgo funcional donde unir ambos.',
+      ],
     },
   },
   stack: [
