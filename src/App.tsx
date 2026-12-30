@@ -5,6 +5,7 @@ import { ModeProvider } from '@/context/ModeProvider';
 import { Hero } from '@/sections/Hero/Hero';
 import { About } from '@/sections/About/About';
 import Stack from '@/sections/Stack/Stack';
+import Experience from './sections/Experience/Experience';
 
 export function App() {
   return (
@@ -13,6 +14,7 @@ export function App() {
         <Hero />
         <About />
         <Stack />
+        <Experience />
       </AppShell>
     </ModeProvider>
   );
