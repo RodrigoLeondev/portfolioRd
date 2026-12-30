@@ -5,9 +5,9 @@ import { CvDropdown } from '@/components/ui/CvDropdown';
 import { pickStats } from '@/domain/stats';
 import { useMode } from '@/hooks/useMode';
 import { useProfile } from '@/hooks/useProfile';
+import { CodeCard } from '@/sections/Hero/CodeCard';
 import { HeroStats } from '@/sections/Hero/HeroStats';
-import ProfileCard from './ProfileCard';
-import { CodeCard } from './CodeCard';
+import ProfileCard from '@/sections/Hero/ProfileCard';
 
 export function Hero() {
   const profile = useProfile();
