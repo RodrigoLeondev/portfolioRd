@@ -209,7 +209,7 @@ export const profile: Profile = {
         summary:
           'Seguimiento integral de siniestros y reparaciones para aseguradoras y retail, con cobertura nacional.',
         highlights: [
-          "Cuentas AIG, ACA y retail: Walmart, Costco, Sam's, Best Buy, Amazon y otras.",
+          "Cuentas AIG, AXA y retail: Walmart, Costco, Sam's, Best Buy, Amazon y otras.",
           'Cobertura nacional con un flujo de extremo a extremo.',
           '-70% reincidencias y -40% costos operativos.',
         ],
