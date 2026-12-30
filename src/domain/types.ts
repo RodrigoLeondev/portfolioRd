@@ -5,6 +5,7 @@ export type SectionId = 'sobre-mi' | 'stack' | 'experiencia' | 'proyectos' | 'fo
 export interface NavLink {
   label: string;
   href: string;
+  mode?: Track;
 }
 
 export interface HeroMode {
@@ -40,6 +41,7 @@ export interface TerminalEntry {
 export interface StackGroup {
   title: string;
   items: readonly string[];
+  wide?: boolean;
 }
 
 export interface Role {

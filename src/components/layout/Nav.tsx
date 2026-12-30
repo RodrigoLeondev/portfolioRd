@@ -1,18 +1,21 @@
 import { Download, Menu, X } from 'lucide-react';
 import { useCallback, useRef, useState } from 'react';
-import { Container } from '../ui/Container';
-import { CvDropdown } from '../ui/CvDropdown';
+import { Container } from '@/components/ui/Container';
+import { CvDropdown } from '@/components/ui/CvDropdown';
+import { navLinksFor } from '@/domain/nav';
 import { useDismiss } from '@/hooks/useDismiss';
+import { useMode } from '@/hooks/useMode';
 import { useProfile } from '@/hooks/useProfile';
 
 const MOBILE_MENU_ID = 'menu-movil';
 
 function Nav() {
   const profile = useProfile();
+  const { mode } = useMode();
+  const links = navLinksFor(profile.nav, mode);
   const headerRef = useRef<HTMLElement>(null);
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // Referencia estable: es dependencia del efecto de useDismiss
   const closeMenu = useCallback(() => setMenuOpen(false), []);
   useDismiss(headerRef, menuOpen, closeMenu);
 
@@ -25,7 +28,7 @@ function Nav() {
         <p className="text-lg font-bold">Rodrigo Leon</p>
         <nav aria-label="Secciones" className="hidden lg:block">
           <ul className="flex items-center gap-1">
-            {profile.nav.map((link) => (
+            {links.map((link) => (
               <li key={link.href}>
                 <a
                   href={link.href}
@@ -60,7 +63,7 @@ function Nav() {
       >
         <Container className="py-3">
           <ul>
-            {profile.nav.map((link) => (
+            {links.map((link) => (
               <li key={link.href}>
                 <a
                   href={link.href}

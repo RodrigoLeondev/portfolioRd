@@ -3,7 +3,8 @@ import { AppShell } from '@/components/layout/AppShell';
 import Nav from '@/components/layout/Nav';
 import { ModeProvider } from '@/context/ModeProvider';
 import { Hero } from '@/sections/Hero/Hero';
-import { About } from './sections/About/About';
+import { About } from '@/sections/About/About';
+import Stack from '@/sections/Stack/Stack';
 
 export function App() {
   return (
@@ -11,6 +12,7 @@ export function App() {
       <AppShell header={<Nav />} footer={<Footer />}>
         <Hero />
         <About />
+        <Stack />
       </AppShell>
     </ModeProvider>
   );

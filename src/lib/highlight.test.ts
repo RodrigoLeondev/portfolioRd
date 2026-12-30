@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { splitHighlights, stripHighlights } from './highlight';
+import { splitHighlights, stripHighlights } from '@/lib/highlight';
 
 describe('splitHighlights', () => {
   it('returns plain text as a single segment', () => {

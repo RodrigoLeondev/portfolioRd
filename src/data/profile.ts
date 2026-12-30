@@ -23,7 +23,7 @@ export const profile: Profile = {
   },
   nav: [
     { href: '#sobre-mi', label: 'Sobre mí' },
-    { href: '#stack', label: 'Stack' },
+    { href: '#stack', label: 'Stack', mode: 'dev' },
     { href: '#experiencia', label: 'Experiencia' },
     { href: '#proyectos', label: 'Proyectos' },
     { href: '#contacto', label: 'Contacto' },
@@ -140,10 +140,12 @@ export const profile: Profile = {
     {
       title: 'DevOps',
       items: ['Docker', 'Kubernetes', 'AWS (S3, CodeCommit)', 'GitHub Actions', 'CI/CD', 'Vercel'],
+      wide: true,
     },
     {
       title: 'Arquitectura',
       items: ['Hexagonal', 'SOLID', 'Clean Code', 'Microservicios', 'Micro Frontends', 'Scrum'],
+      wide: true,
     },
   ],
   experience: {
