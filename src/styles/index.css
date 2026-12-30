@@ -67,3 +67,16 @@
   background-size: 24px 24px;
   mask-image: linear-gradient(to bottom, black 40%, transparent);
 }
+
+@utility rows-collapsed {
+  grid-template-rows: 0fr;
+}
+
+@utility rows-expanded {
+  grid-template-rows: 1fr;
+}
+
+@utility transition-rows {
+  transition-property: grid-template-rows;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
