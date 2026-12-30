@@ -1,5 +1,6 @@
 import TitleSections from '@/components/layout/TitleSections';
 import { Container } from '@/components/ui/Container';
+import { HighlightedText } from '@/components/ui/HighlightedText';
 import { useMode } from '@/hooks/useMode';
 import { useProfile } from '@/hooks/useProfile';
 
@@ -8,12 +9,12 @@ export function About() {
   const { mode } = useMode();
 
   return (
-    <Container className="py-16 sm:py-24" aria-labelledby="about-title">
+    <Container className="py-16 text-center sm:py-24 lg:text-left" aria-labelledby="about-title">
       <TitleSections title={profile.about.title} numCounterSection="01" id="about-title" />
-      <div className="mt-8 text-lg text-gray-700 dark:text-gray-300">
+      <div className="mx-auto mt-8 max-w-3xl text-lg text-gray-700 lg:mx-0 dark:text-gray-300">
         {profile.about.body[mode].map((paragraph, index) => (
           <p key={index} className="mb-4">
-            {paragraph}
+            <HighlightedText text={paragraph} />
           </p>
         ))}
       </div>

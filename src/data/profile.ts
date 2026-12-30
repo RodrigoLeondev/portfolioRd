@@ -107,12 +107,12 @@ export const profile: Profile = {
     title: 'Sobre mí',
     body: {
       dev: [
-        'Desarrollador full stack con más de 2 años entregando producto: dos apps en producción en LTP Global (un sistema administrativo aduanal y una app móvil en React Native) y hoy una plataforma de programación de TV para 3 canales en Muhami, con microservicios en Python, Kafka y gRPC, micro frontends en React y CI/CD en AWS.',
+        '**Desarrollador Full Stack** con más de 2 años entregando productos: dos apps en producción en LTP Global (un sistema administrativo aduanal con **React** y **Mongo DB** y una app móvil en **React Native**) y hoy una plataforma de programación de TV para 3 canales en Muhami, con microservicios en **Python**, **Kafka** y **gRPC**, micro frontends en **React** y **CI/CD en AWS**.',
         'Vengo de seis años dirigiendo operaciones, así que entiendo el negocio detrás del código y priorizo lo que resuelve un problema real. Busco un equipo de producto donde aportar como desarrollador full stack.',
       ],
       ops: [
-        'Seis años dirigiendo la operación de un Service Center para cuentas como AIG, ACA y retail: bajé 70% las reincidencias y 40% los costos operativos.',
-        'Desde 2024 llevo esa visión a tecnología: fui líder funcional en LTP Global, traduciendo necesidades del negocio en prototipos en Figma para dos apps en producción, y soy Scrum Master certificado. Hablo el idioma de operaciones y el de tecnología. Busco un rol de gerencia de operaciones o liderazgo funcional donde unir ambos.',
+        '**6 años** dirigiendo la operación de un Centro de Servicio para cuentas como **AIG**, **AXA** y retail: bajé **70%** las reincidencias y **40%** los **costos operativos**.',
+        'Desde 2024 llevo esa visión a tecnología: fui **líder funcional** y parte del equipo de **SCRUM** en LTP Global, traduciendo necesidades del negocio en prototipos en Figma para dos apps en producción, y soy Scrum Master certificado. Hablo el idioma de **operaciones** y el de **tecnología**. Busco un rol de **gerencia de operaciones** o **liderazgo funcional** donde unir ambos.',
       ],
     },
   },
