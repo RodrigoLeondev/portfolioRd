@@ -7,14 +7,14 @@ export const profile: Profile = {
   role: 'Full Stack Developer & Functional Lead',
   location: 'CDMX, México',
   availability: 'Disponible de inmediato · CDMX / Remoto',
-  email: 'rodrigoleon.dev@gmail.com',
+  email: 'rodrigoaleleon32@gmail.com',
   photo: {
     src: '/images/perfil.webp',
     alt: 'Retrato de Rodrigo León',
   },
   links: {
     github: 'https://github.com/RodrigoLeondev',
-    linkedin: 'https://www.linkedin.com/in/rodrigoalejandro-leonalanis',
+    linkedin: 'https://www.linkedin.com/in/rodrigoalejandro-leonalanis/',
   },
   seo: {
     title: 'Rodrigo León · Full Stack Developer & Functional Lead',
@@ -286,9 +286,24 @@ export const profile: Profile = {
   },
   education: {
     certifications: [
-      { title: 'Scrum Master Certified', issuer: 'ScrumStudy', date: '2024' },
-      { title: 'Desarrollo Web Full Stack', issuer: 'Kodemia', date: '2023' },
-      { title: 'ITIL v4', issuer: 'Certificación', date: 'En curso' },
+      {
+        title: 'Scrum Master Certified',
+        issuer: 'ScrumStudy',
+        date: '2024',
+        status: 'completed',
+      },
+      {
+        title: 'Desarrollo Web Full Stack',
+        issuer: 'Kodemia',
+        date: '2023',
+        status: 'completed',
+      },
+      {
+        title: "CS50's Web Programming with Python and JavaScript",
+        issuer: 'Harvard University',
+        date: 'En curso',
+        status: 'in-progress',
+      },
     ],
     languages: [
       { name: 'Español', level: 'Nativo' },

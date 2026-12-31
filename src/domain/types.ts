@@ -77,10 +77,13 @@ export interface Project {
   visual: ProjectVisual;
 }
 
+export type CertificationStatus = 'completed' | 'in-progress';
+
 export interface Certification {
   title: string;
   issuer: string;
   date: string;
+  status: CertificationStatus;
 }
 
 export interface Language {

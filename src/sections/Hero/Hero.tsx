@@ -1,7 +1,7 @@
 import { ModeSwitch } from '@/components/layout/ModeSwitch';
-import { buttonStyles } from '@/components/ui/buttonStyles';
 import { Container } from '@/components/ui/Container';
 import { CvDropdown } from '@/components/ui/CvDropdown';
+import { LinkButton } from '@/components/ui/LinkButton';
 import { pickStats } from '@/domain/stats';
 import { useMode } from '@/hooks/useMode';
 import { useProfile } from '@/hooks/useProfile';
@@ -36,9 +36,7 @@ export function Hero() {
           </div>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
             <CvDropdown />
-            <a href="#github" className={buttonStyles('secondary')}>
-              Ver GitHub
-            </a>
+            <LinkButton href={profile.links.github}>Ver GitHub</LinkButton>
           </div>
         </div>
         <div className="flex flex-col gap-6 lg:sticky lg:top-45 lg:pl-6">

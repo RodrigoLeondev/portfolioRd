@@ -1,6 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { Footer } from '@/components/layout/Footer';
+import { staticProfileRepository } from '@/services/ProfileRepository';
+
+const { footer } = staticProfileRepository.getProfile();
 
 describe('Footer', () => {
   beforeEach(() => {
@@ -16,5 +19,11 @@ describe('Footer', () => {
     render(<Footer />);
 
     expect(screen.getByRole('contentinfo')).toHaveTextContent('2030');
+  });
+
+  it('shows the footer text from the profile', () => {
+    render(<Footer />);
+
+    expect(screen.getByRole('contentinfo')).toHaveTextContent(footer);
   });
 });
